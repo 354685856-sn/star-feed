@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed-categories/v1",
-  "generated_at": "2026-12-02T02:22:45Z",
+  "generated_at": "2026-12-03T07:13:45Z",
   "by_language": {
     "JavaScript": [
       {
@@ -93,6 +93,13 @@
         "full_name": "ballred/obsidian-claude-pkm",
         "url": "https://github.com/ballred/obsidian-claude-pkm",
         "description": "A complete starter kit for an Obsidian + Claude Code personal knowledge management system."
+      }
+    ],
+    "antigravity": [
+      {
+        "full_name": "YishenTu/claudian",
+        "url": "https://github.com/YishenTu/claudian",
+        "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
       }
     ],
     "awesome": [
