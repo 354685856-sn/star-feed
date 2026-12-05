@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-04T20:47:54Z",
+  "generated_at": "2026-12-05T07:42:56Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -67,15 +67,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26201,
-      "forks": 10604,
-      "open_issues": 439,
+      "stars": 26214,
+      "forks": 10626,
+      "open_issues": 492,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-04T19:47:01Z",
-      "updated_at": "2026-12-04T20:00:57Z",
+      "pushed_at": "2026-12-04T22:50:11Z",
+      "updated_at": "2026-12-05T07:41:36Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -224,7 +224,7 @@
       "description": "Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD for a proactive, persistent AI assistant",
       "language": "Unknown",
       "topics": [],
-      "stars": 928,
+      "stars": 927,
       "forks": 197,
       "open_issues": 1,
       "license": null,
@@ -232,7 +232,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-06-09T16:16:46Z",
-      "updated_at": "2026-12-03T23:59:24Z",
+      "updated_at": "2026-12-05T00:08:49Z",
       "created_at": "2026-03-29T19:43:10Z",
       "starred_at": "2026-04-08T09:14:32Z"
     },
@@ -304,15 +304,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16176,
-      "forks": 1120,
-      "open_issues": 41,
+      "stars": 16179,
+      "forks": 1122,
+      "open_issues": 43,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-04T15:43:44Z",
-      "updated_at": "2026-12-04T19:37:41Z",
+      "pushed_at": "2026-12-05T06:36:23Z",
+      "updated_at": "2026-12-05T06:26:43Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
