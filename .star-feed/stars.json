@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-05T07:42:56Z",
+  "generated_at": "2026-12-05T20:27:18Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -67,15 +67,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26214,
-      "forks": 10626,
-      "open_issues": 492,
+      "stars": 26252,
+      "forks": 10682,
+      "open_issues": 599,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
       "pushed_at": "2026-12-04T22:50:11Z",
-      "updated_at": "2026-12-05T07:41:36Z",
+      "updated_at": "2026-12-05T20:13:41Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -144,7 +144,7 @@
         "sqlite",
         "tauri"
       ],
-      "stars": 115,
+      "stars": 116,
       "forks": 16,
       "open_issues": 1,
       "license": "NOASSERTION",
@@ -152,7 +152,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-11-09T11:14:13Z",
-      "updated_at": "2026-11-27T13:38:20Z",
+      "updated_at": "2026-12-05T08:48:33Z",
       "created_at": "2026-07-04T18:03:56Z",
       "starred_at": "2026-07-09T07:07:04Z"
     },
@@ -260,7 +260,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-02-18T02:01:08Z",
-      "updated_at": "2026-12-04T15:22:43Z",
+      "updated_at": "2026-12-05T16:49:13Z",
       "created_at": "2025-08-07T22:09:42Z",
       "starred_at": "2026-04-08T09:14:29Z"
     },
@@ -280,7 +280,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-11T22:44:28Z",
-      "updated_at": "2026-12-04T16:50:00Z",
+      "updated_at": "2026-12-05T19:39:08Z",
       "created_at": "2025-09-12T00:40:48Z",
       "starred_at": "2026-04-08T09:14:26Z"
     },
@@ -304,15 +304,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16179,
-      "forks": 1122,
-      "open_issues": 43,
+      "stars": 16182,
+      "forks": 1121,
+      "open_issues": 44,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-05T06:36:23Z",
-      "updated_at": "2026-12-05T06:26:43Z",
+      "pushed_at": "2026-12-05T19:22:59Z",
+      "updated_at": "2026-12-05T13:25:39Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
