@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-09T11:16:49Z",
+  "generated_at": "2026-12-10T02:58:29Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -67,15 +67,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26436,
-      "forks": 10944,
-      "open_issues": 578,
+      "stars": 26459,
+      "forks": 10978,
+      "open_issues": 512,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-08T22:57:40Z",
-      "updated_at": "2026-12-09T11:15:38Z",
+      "pushed_at": "2026-12-09T22:53:06Z",
+      "updated_at": "2026-12-10T02:52:26Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -204,7 +204,7 @@
       "description": "Give Claude Code a memory that evolves with your codebase. Hooks automatically capture sessions, the Claude Agent SDK extracts key decisions and lessons, and an LLM compiler organizes everything into structured, cross-referenced knowledge articles - inspired by Karpathy's LLM Knowledge Base architecture.",
       "language": "Python",
       "topics": [],
-      "stars": 1333,
+      "stars": 1334,
       "forks": 332,
       "open_issues": 23,
       "license": null,
@@ -212,7 +212,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-06T19:46:57Z",
-      "updated_at": "2026-12-09T09:57:53Z",
+      "updated_at": "2026-12-10T01:53:30Z",
       "created_at": "2026-04-06T14:28:45Z",
       "starred_at": "2026-04-08T09:14:35Z"
     },
@@ -224,7 +224,7 @@
       "description": "Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD for a proactive, persistent AI assistant",
       "language": "Unknown",
       "topics": [],
-      "stars": 929,
+      "stars": 930,
       "forks": 198,
       "open_issues": 1,
       "license": null,
@@ -232,7 +232,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-06-09T16:16:46Z",
-      "updated_at": "2026-12-06T23:25:16Z",
+      "updated_at": "2026-12-10T02:51:06Z",
       "created_at": "2026-03-29T19:43:10Z",
       "starred_at": "2026-04-08T09:14:32Z"
     },
@@ -252,7 +252,7 @@
         "productivity",
         "second-brain"
       ],
-      "stars": 1904,
+      "stars": 1905,
       "forks": 130,
       "open_issues": 11,
       "license": "MIT",
@@ -260,7 +260,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-02-18T02:01:08Z",
-      "updated_at": "2026-12-05T22:02:17Z",
+      "updated_at": "2026-12-09T12:18:56Z",
       "created_at": "2025-08-07T22:09:42Z",
       "starred_at": "2026-04-08T09:14:29Z"
     },
@@ -304,15 +304,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16235,
-      "forks": 1131,
-      "open_issues": 40,
+      "stars": 16241,
+      "forks": 1135,
+      "open_issues": 39,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-09T10:40:48Z",
-      "updated_at": "2026-12-09T09:58:34Z",
+      "pushed_at": "2026-12-10T02:58:03Z",
+      "updated_at": "2026-12-10T01:57:36Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
