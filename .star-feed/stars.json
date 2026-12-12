@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-11T15:01:35Z",
+  "generated_at": "2026-12-12T09:31:04Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -67,15 +67,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26532,
-      "forks": 11094,
-      "open_issues": 627,
+      "stars": 26554,
+      "forks": 11136,
+      "open_issues": 611,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-10T22:51:14Z",
-      "updated_at": "2026-12-11T14:45:16Z",
+      "pushed_at": "2026-12-11T22:49:32Z",
+      "updated_at": "2026-12-12T09:04:44Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -224,7 +224,7 @@
       "description": "Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD for a proactive, persistent AI assistant",
       "language": "Unknown",
       "topics": [],
-      "stars": 932,
+      "stars": 933,
       "forks": 200,
       "open_issues": 1,
       "license": null,
@@ -232,7 +232,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-06-09T16:16:46Z",
-      "updated_at": "2026-12-11T02:36:03Z",
+      "updated_at": "2026-12-12T00:55:25Z",
       "created_at": "2026-03-29T19:43:10Z",
       "starred_at": "2026-04-08T09:14:32Z"
     },
@@ -252,7 +252,7 @@
         "productivity",
         "second-brain"
       ],
-      "stars": 1906,
+      "stars": 1907,
       "forks": 130,
       "open_issues": 11,
       "license": "MIT",
@@ -260,7 +260,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-02-18T02:01:08Z",
-      "updated_at": "2026-12-10T15:20:15Z",
+      "updated_at": "2026-12-12T02:46:13Z",
       "created_at": "2025-08-07T22:09:42Z",
       "starred_at": "2026-04-08T09:14:29Z"
     },
@@ -272,7 +272,7 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 2621,
+      "stars": 2620,
       "forks": 194,
       "open_issues": 11,
       "license": "MIT",
@@ -280,7 +280,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-11T22:44:28Z",
-      "updated_at": "2026-12-08T14:05:06Z",
+      "updated_at": "2026-12-12T07:06:17Z",
       "created_at": "2025-09-12T00:40:48Z",
       "starred_at": "2026-04-08T09:14:26Z"
     },
@@ -304,15 +304,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16256,
+      "stars": 16258,
       "forks": 1136,
-      "open_issues": 40,
+      "open_issues": 39,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-11T14:52:57Z",
-      "updated_at": "2026-12-11T14:18:23Z",
+      "pushed_at": "2026-12-12T07:13:08Z",
+      "updated_at": "2026-12-12T07:22:35Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
