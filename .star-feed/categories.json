@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed-categories/v1",
-  "generated_at": "2026-12-14T13:59:34Z",
+  "generated_at": "2026-12-15T13:54:00Z",
   "by_language": {
     "JavaScript": [
       {
@@ -69,6 +69,13 @@
     ]
   },
   "by_topic": {
+    "ade": [
+      {
+        "full_name": "YishenTu/claudian",
+        "url": "https://github.com/YishenTu/claudian",
+        "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
+      }
+    ],
     "agent-workflows": [
       {
         "full_name": "jremick/codexmaxxing",
