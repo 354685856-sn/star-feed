@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-18T21:57:22Z",
+  "generated_at": "2026-12-19T05:08:05Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -68,15 +68,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26855,
-      "forks": 11863,
-      "open_issues": 929,
+      "stars": 26861,
+      "forks": 11879,
+      "open_issues": 848,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-18T19:51:42Z",
-      "updated_at": "2026-12-18T21:52:24Z",
+      "pushed_at": "2026-12-18T23:11:43Z",
+      "updated_at": "2026-12-19T05:03:09Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -172,7 +172,7 @@
       "homepage": "https://crimeacs.github.io/writing/memory-engineering/",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-18T19:17:50Z",
+      "pushed_at": "2026-12-18T22:59:05Z",
       "updated_at": "2026-12-12T18:25:26Z",
       "created_at": "2026-01-30T17:23:47Z",
       "starred_at": "2026-04-08T09:14:41Z"
@@ -185,7 +185,7 @@
       "description": "Connect Claude Code and other AI tools to your Obsidian notes using Model Context Protocol (MCP)",
       "language": "TypeScript",
       "topics": [],
-      "stars": 368,
+      "stars": 367,
       "forks": 55,
       "open_issues": 19,
       "license": "0BSD",
@@ -193,7 +193,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2025-06-27T01:35:19Z",
-      "updated_at": "2026-12-15T19:55:29Z",
+      "updated_at": "2026-12-19T03:30:18Z",
       "created_at": "2025-06-18T04:59:21Z",
       "starred_at": "2026-04-08T09:14:38Z"
     },
@@ -275,7 +275,7 @@
       "topics": [],
       "stars": 2620,
       "forks": 192,
-      "open_issues": 11,
+      "open_issues": 10,
       "license": "MIT",
       "homepage": "",
       "archived": false,
@@ -306,15 +306,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16324,
+      "stars": 16326,
       "forks": 1146,
-      "open_issues": 36,
+      "open_issues": 35,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
       "pushed_at": "2026-12-18T12:55:17Z",
-      "updated_at": "2026-12-18T21:31:50Z",
+      "updated_at": "2026-12-19T03:45:04Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
