@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-19T17:01:08Z",
+  "generated_at": "2026-12-19T21:15:23Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -68,15 +68,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 26897,
-      "forks": 11947,
-      "open_issues": 939,
+      "stars": 26902,
+      "forks": 11958,
+      "open_issues": 932,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-19T16:36:30Z",
-      "updated_at": "2026-12-19T16:21:01Z",
+      "pushed_at": "2026-12-19T19:47:40Z",
+      "updated_at": "2026-12-19T19:41:38Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -165,15 +165,15 @@
       "description": "Your AI pair programmer's memory, synced to Obsidian",
       "language": "Python",
       "topics": [],
-      "stars": 90,
+      "stars": 92,
       "forks": 17,
       "open_issues": 0,
       "license": "MIT",
       "homepage": "https://crimeacs.github.io/writing/memory-engineering/",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-19T16:43:00Z",
-      "updated_at": "2026-12-19T16:50:55Z",
+      "pushed_at": "2026-12-19T17:37:57Z",
+      "updated_at": "2026-12-19T18:22:02Z",
       "created_at": "2026-01-30T17:23:47Z",
       "starred_at": "2026-04-08T09:14:41Z"
     },
@@ -225,7 +225,7 @@
       "description": "Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD for a proactive, persistent AI assistant",
       "language": "Unknown",
       "topics": [],
-      "stars": 939,
+      "stars": 940,
       "forks": 199,
       "open_issues": 1,
       "license": null,
@@ -233,7 +233,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-06-09T16:16:46Z",
-      "updated_at": "2026-12-18T02:54:24Z",
+      "updated_at": "2026-12-19T19:55:45Z",
       "created_at": "2026-03-29T19:43:10Z",
       "starred_at": "2026-04-08T09:14:32Z"
     },
@@ -306,7 +306,7 @@
         "pi",
         "productivity"
       ],
-      "stars": 16329,
+      "stars": 16331,
       "forks": 1146,
       "open_issues": 39,
       "license": "MIT",
@@ -314,7 +314,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-12-19T07:45:36Z",
-      "updated_at": "2026-12-19T15:48:24Z",
+      "updated_at": "2026-12-19T21:00:22Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
