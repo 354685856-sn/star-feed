@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed-categories/v1",
-  "generated_at": "2026-12-20T12:11:29Z",
+  "generated_at": "2026-12-20T17:19:12Z",
   "by_language": {
     "JavaScript": [
       {
@@ -18,7 +18,7 @@
       {
         "full_name": "crimeacs/claude-note",
         "url": "https://github.com/crimeacs/claude-note",
-        "description": "Your AI pair programmer's memory, synced to Obsidian"
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
       },
       {
         "full_name": "coleam00/claude-memory-compiler",
@@ -76,6 +76,13 @@
         "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
       }
     ],
+    "agent-memory": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
     "agent-workflows": [
       {
         "full_name": "jremick/codexmaxxing",
@@ -97,12 +104,22 @@
         "description": "Guides and resources for getting more out of Codex in agentic work"
       },
       {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
+      {
         "full_name": "ballred/obsidian-claude-pkm",
         "url": "https://github.com/ballred/obsidian-claude-pkm",
         "description": "A complete starter kit for an Obsidian + Claude Code personal knowledge management system."
       }
     ],
     "antigravity": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
       {
         "full_name": "YishenTu/claudian",
         "url": "https://github.com/YishenTu/claudian",
@@ -123,7 +140,19 @@
         "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表"
       }
     ],
+    "bm25": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
     "claude-code": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
       {
         "full_name": "ballred/obsidian-claude-pkm",
         "url": "https://github.com/ballred/obsidian-claude-pkm",
@@ -135,6 +164,13 @@
         "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
       }
     ],
+    "cli": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
     "codex": [
       {
         "full_name": "jremick/codexmaxxing",
@@ -142,9 +178,28 @@
         "description": "Guides and resources for getting more out of Codex in agentic work"
       },
       {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
+      {
         "full_name": "YishenTu/claudian",
         "url": "https://github.com/YishenTu/claudian",
         "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
+      }
+    ],
+    "coding-assistant": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
+    "cursor": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
       }
     ],
     "deepseek-harness": [
@@ -187,6 +242,13 @@
         "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表"
       }
     ],
+    "gemini-cli": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
     "github-stars": [
       {
         "full_name": "xingranya/GitHub-Stars-AI-Tools",
@@ -208,6 +270,13 @@
         "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault."
       }
     ],
+    "hybrid-search": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
     "ide": [
       {
         "full_name": "YishenTu/claudian",
@@ -220,6 +289,18 @@
         "full_name": "xingranya/GitHub-Stars-AI-Tools",
         "url": "https://github.com/xingranya/GitHub-Stars-AI-Tools",
         "description": "本地优先的 GitHub Stars AI 桌面应用，可 AI 检索/解析已 Star 项目。Local-first AI desktop app for GitHub Stars."
+      },
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
+    "llm-memory": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
       }
     ],
     "local-first": [
@@ -227,6 +308,18 @@
         "full_name": "xingranya/GitHub-Stars-AI-Tools",
         "url": "https://github.com/xingranya/GitHub-Stars-AI-Tools",
         "description": "本地优先的 GitHub Stars AI 桌面应用，可 AI 检索/解析已 Star 项目。Local-first AI desktop app for GitHub Stars."
+      },
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
+    "markdown": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
       }
     ],
     "natural-language-search": [
@@ -237,6 +330,11 @@
       }
     ],
     "obsidian": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
       {
         "full_name": "ballred/obsidian-claude-pkm",
         "url": "https://github.com/ballred/obsidian-claude-pkm",
@@ -256,6 +354,11 @@
       }
     ],
     "opencode": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      },
       {
         "full_name": "YishenTu/claudian",
         "url": "https://github.com/YishenTu/claudian",
@@ -293,6 +396,20 @@
         "full_name": "jremick/codexmaxxing",
         "url": "https://github.com/jremick/codexmaxxing",
         "description": "Guides and resources for getting more out of Codex in agentic work"
+      }
+    ],
+    "python": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
+      }
+    ],
+    "qmd": [
+      {
+        "full_name": "crimeacs/claude-note",
+        "url": "https://github.com/crimeacs/claude-note",
+        "description": "Local-first Markdown memory & pre-action recall for Claude Code, Codex, Antigravity & OpenCode. Obsidian + QMD hybrid search. 95.2% LongMemEval-S (Sonnet)."
       }
     ],
     "react": [
