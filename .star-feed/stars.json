@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-26T05:50:20Z",
+  "generated_at": "2026-12-26T12:58:48Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -79,15 +79,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 27127,
-      "forks": 12642,
-      "open_issues": 1050,
+      "stars": 27141,
+      "forks": 12683,
+      "open_issues": 1156,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
       "pushed_at": "2026-12-25T22:52:56Z",
-      "updated_at": "2026-12-26T03:53:48Z",
+      "updated_at": "2026-12-26T12:35:39Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -304,7 +304,7 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 2623,
+      "stars": 2622,
       "forks": 193,
       "open_issues": 10,
       "license": "MIT",
@@ -312,7 +312,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-11T22:44:28Z",
-      "updated_at": "2026-12-26T02:56:06Z",
+      "updated_at": "2026-12-26T06:58:17Z",
       "created_at": "2025-09-12T00:40:48Z",
       "starred_at": "2026-04-08T09:14:26Z"
     },
@@ -337,15 +337,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16383,
+      "stars": 16387,
       "forks": 1145,
       "open_issues": 31,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-26T04:00:00Z",
-      "updated_at": "2026-12-26T04:46:53Z",
+      "pushed_at": "2026-12-26T11:07:08Z",
+      "updated_at": "2026-12-26T12:51:35Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
