@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-25T22:51:46Z",
+  "generated_at": "2026-12-26T05:50:20Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -79,15 +79,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 27118,
-      "forks": 12612,
-      "open_issues": 978,
+      "stars": 27127,
+      "forks": 12642,
+      "open_issues": 1050,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-25T22:51:43Z",
-      "updated_at": "2026-12-25T21:18:58Z",
+      "pushed_at": "2026-12-25T22:52:56Z",
+      "updated_at": "2026-12-26T03:53:48Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -284,7 +284,7 @@
         "productivity",
         "second-brain"
       ],
-      "stars": 1914,
+      "stars": 1913,
       "forks": 131,
       "open_issues": 11,
       "license": "MIT",
@@ -292,7 +292,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-02-18T02:01:08Z",
-      "updated_at": "2026-12-25T10:15:13Z",
+      "updated_at": "2026-12-25T23:17:22Z",
       "created_at": "2025-08-07T22:09:42Z",
       "starred_at": "2026-04-08T09:14:29Z"
     },
@@ -304,7 +304,7 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 2622,
+      "stars": 2623,
       "forks": 193,
       "open_issues": 10,
       "license": "MIT",
@@ -312,7 +312,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-11T22:44:28Z",
-      "updated_at": "2026-12-25T02:27:54Z",
+      "updated_at": "2026-12-26T02:56:06Z",
       "created_at": "2025-09-12T00:40:48Z",
       "starred_at": "2026-04-08T09:14:26Z"
     },
@@ -337,15 +337,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16380,
+      "stars": 16383,
       "forks": 1145,
-      "open_issues": 37,
+      "open_issues": 31,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-25T21:13:25Z",
-      "updated_at": "2026-12-25T21:03:12Z",
+      "pushed_at": "2026-12-26T04:00:00Z",
+      "updated_at": "2026-12-26T04:46:53Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
