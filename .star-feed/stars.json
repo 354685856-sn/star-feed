@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-27T13:12:55Z",
+  "generated_at": "2026-12-27T22:14:24Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -79,15 +79,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 27176,
-      "forks": 12788,
-      "open_issues": 1239,
+      "stars": 27187,
+      "forks": 12819,
+      "open_issues": 1056,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-26T22:52:41Z",
-      "updated_at": "2026-12-27T13:12:25Z",
+      "pushed_at": "2026-12-27T20:19:35Z",
+      "updated_at": "2026-12-27T21:48:47Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -284,7 +284,7 @@
         "productivity",
         "second-brain"
       ],
-      "stars": 1913,
+      "stars": 1915,
       "forks": 131,
       "open_issues": 11,
       "license": "MIT",
@@ -292,7 +292,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-02-18T02:01:08Z",
-      "updated_at": "2026-12-25T23:17:22Z",
+      "updated_at": "2026-12-27T15:55:05Z",
       "created_at": "2025-08-07T22:09:42Z",
       "starred_at": "2026-04-08T09:14:29Z"
     },
@@ -305,7 +305,7 @@
       "language": "Python",
       "topics": [],
       "stars": 2622,
-      "forks": 193,
+      "forks": 194,
       "open_issues": 10,
       "license": "MIT",
       "homepage": "",
@@ -337,15 +337,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16392,
-      "forks": 1146,
+      "stars": 16396,
+      "forks": 1147,
       "open_issues": 31,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-27T12:42:41Z",
-      "updated_at": "2026-12-27T09:18:44Z",
+      "pushed_at": "2026-12-27T16:58:05Z",
+      "updated_at": "2026-12-27T22:04:30Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
