@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-30T06:20:13Z",
+  "generated_at": "2026-12-30T23:32:39Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -79,15 +79,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 27293,
-      "forks": 13082,
-      "open_issues": 1247,
+      "stars": 27316,
+      "forks": 13172,
+      "open_issues": 1159,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-29T22:54:58Z",
-      "updated_at": "2026-12-30T06:14:07Z",
+      "pushed_at": "2026-12-30T22:53:26Z",
+      "updated_at": "2026-12-30T23:24:11Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -337,15 +337,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16424,
-      "forks": 1149,
-      "open_issues": 39,
+      "stars": 16430,
+      "forks": 1150,
+      "open_issues": 37,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-30T05:58:41Z",
-      "updated_at": "2026-12-30T05:47:09Z",
+      "pushed_at": "2026-12-30T17:18:02Z",
+      "updated_at": "2026-12-30T22:51:16Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
