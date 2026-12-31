@@ -1,6 +1,6 @@
 {
   "schema_version": "star-feed/v1",
-  "generated_at": "2026-12-30T23:32:39Z",
+  "generated_at": "2026-12-31T06:16:22Z",
   "owner": "354685856-sn",
   "source": {
     "type": "github-stars",
@@ -79,15 +79,15 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 27316,
-      "forks": 13172,
-      "open_issues": 1159,
+      "stars": 27333,
+      "forks": 13201,
+      "open_issues": 1242,
       "license": "CC0-1.0",
       "homepage": "https://awesome-dsh-plugin.com",
       "archived": false,
       "fork": false,
       "pushed_at": "2026-12-30T22:53:26Z",
-      "updated_at": "2026-12-30T23:24:11Z",
+      "updated_at": "2026-12-31T06:14:15Z",
       "created_at": "2026-08-13T13:55:31Z",
       "starred_at": "2026-10-19T14:05:03Z"
     },
@@ -256,7 +256,7 @@
       "description": "Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD for a proactive, persistent AI assistant",
       "language": "Unknown",
       "topics": [],
-      "stars": 952,
+      "stars": 953,
       "forks": 200,
       "open_issues": 1,
       "license": null,
@@ -264,7 +264,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-06-09T16:16:46Z",
-      "updated_at": "2026-12-28T06:50:23Z",
+      "updated_at": "2026-12-31T01:09:23Z",
       "created_at": "2026-03-29T19:43:10Z",
       "starred_at": "2026-04-08T09:14:32Z"
     },
@@ -304,7 +304,7 @@
       "description": "",
       "language": "Python",
       "topics": [],
-      "stars": 2621,
+      "stars": 2622,
       "forks": 194,
       "open_issues": 10,
       "license": "MIT",
@@ -312,7 +312,7 @@
       "archived": false,
       "fork": false,
       "pushed_at": "2026-04-11T22:44:28Z",
-      "updated_at": "2026-12-28T05:47:05Z",
+      "updated_at": "2026-12-31T03:27:51Z",
       "created_at": "2025-09-12T00:40:48Z",
       "starred_at": "2026-04-08T09:14:26Z"
     },
@@ -337,15 +337,15 @@
         "pi",
         "productivity"
       ],
-      "stars": 16430,
+      "stars": 16437,
       "forks": 1150,
       "open_issues": 37,
       "license": "MIT",
       "homepage": "",
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-30T17:18:02Z",
-      "updated_at": "2026-12-30T22:51:16Z",
+      "pushed_at": "2026-12-31T04:36:54Z",
+      "updated_at": "2026-12-31T06:15:02Z",
       "created_at": "2025-12-05T17:58:26Z",
       "starred_at": "2026-04-08T09:14:22Z"
     }
